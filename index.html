@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Step through animated neural networks, experiment with activations and gates, and check your understanding with short quizzes.">
+  <title>Neural Lab • Interactive neural networks</title>
+  <link rel="icon" href="network.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fonts/marker.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="lessons.js"></script>
+  <script defer src="diagrams.js"></script>
+  <script defer src="components.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to lesson</a>
+  <header>
+    <div class="mast">
+      <div class="brand-box">
+        <button class="icon-btn mobile" id="open-nav" aria-label="Choose topic" data-icon="menu"></button>
+        <a class="wordmark" href="#mlp"><img src="network.svg" alt="" width="41" height="41"><span>Neural<span>Lab</span></span></a>
+      </div>
+      <nav class="modes" aria-label="Main navigation">
+        <a href="#mlp" data-mode="explore"><i data-icon="compass"></i>Explore</a>
+        <a href="#compare" data-mode="compare"><i data-icon="compare"></i>Compare</a>
+        <a href="#quiz" data-mode="quiz"><i data-icon="quiz"></i>Quiz</a>
+      </nav>
+      <div class="tools">
+        <button class="btn glossary" id="glossary" aria-label="Glossary"><i data-icon="book"></i><span>Glossary</span></button>
+        <button class="icon-btn" id="theme" aria-label="Switch to dark mode" data-icon="moon"></button>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <div class="scrim" id="scrim" hidden></div>
+    <aside id="topics">
+      <div class="topics-inner">
+        <div class="mobile nav-title">Explore topics <button class="icon-btn" id="close-nav" aria-label="Close menu" data-icon="x"></button></div>
+        <nav id="lesson-list" aria-label="Topics"></nav>
+        <div id="progress"></div>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+  <noscript>Please enable JavaScript to use the interactive diagrams.</noscript>
+</body>
+</html>
